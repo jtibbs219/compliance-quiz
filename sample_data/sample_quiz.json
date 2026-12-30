@@ -1,0 +1,36 @@
+{
+  "title": "Information Security Basics",
+  "passing_score": 80,
+  "questions": [
+    {
+      "text": "Someone from IT asks for your password to fix a problem. What should you do?",
+      "options": ["Share it, then change it later", "Decline, because passwords are never shared", "Share it only by phone", "Ask your manager to share it instead"],
+      "correct_index": 1,
+      "policy_reference": "Section 1"
+    },
+    {
+      "text": "You receive a suspicious email. What should you do?",
+      "options": ["Forward it to coworkers as a warning", "Open the attachment to check it", "Report it with the Report button", "Reply and ask who sent it"],
+      "correct_index": 2,
+      "policy_reference": "Section 2"
+    },
+    {
+      "text": "How soon must you report a lost company laptop?",
+      "options": ["Within 1 hour of noticing", "By the end of the day", "Within 24 hours", "On the next business day"],
+      "correct_index": 2,
+      "policy_reference": "Section 3"
+    },
+    {
+      "text": "Which is an approved way to share employee data?",
+      "options": ["Your personal email", "A public file link", "A text message to a coworker", "An approved company system, with someone who needs it for their job"],
+      "correct_index": 3,
+      "policy_reference": "Section 4"
+    },
+    {
+      "text": "When must a manager tell HR that someone is leaving?",
+      "options": ["On or before the effective date", "Within a week after they leave", "At the next payroll run", "Only if HR asks"],
+      "correct_index": 0,
+      "policy_reference": "Section 5"
+    }
+  ]
+}
