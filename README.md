@@ -45,6 +45,26 @@ and logs who made the correction, when, and why.
 | `reports.py` | Reads the roster and writes the CSV report |
 | `menus.py` | Everything the user sees and types |
 
+## Decisions I made
+
+- **A wrong answer key means everyone gets regraded.** If HR made the mistake,
+  employees shouldn't have to retake the quiz to get the right score. The
+  original scores are kept, along with who made the correction, when, and why.
+- **You can lose a pass.** If someone only passed because the answer key was
+  wrong, they go back to Failed and need to retake the quiz. The report should
+  show who knows the actual policy.
+
+## Problems I found while testing
+
+- **A corrected answer was still marked wrong.** I fixed an answer during
+  review, took the quiz, and got that question wrong anyway. The likely cause
+  was the review menu: "A" meant approve, but it was also an answer choice. The
+  menu now uses numbers and shows the saved answer after each approval.
+- **The report didn't show my new score.** After a regrade, it said "regraded"
+  but the score was the same. It was using the first passing attempt instead of
+  the best one. It now uses the highest score and shows the score from before
+  the regrade. There's a test for this so it doesn't come back.
+
 ## Limits
 
 - This is a demo. It has no logins, so anyone can choose the HR menu.
@@ -59,6 +79,8 @@ and logs who made the correction, when, and why.
 
 ## How this was made
 
-Built by Jess Tibbs with Claude, Anthropic's AI assistant. It started as a quiz
-generator design for a college programming course. Claude wrote the first version
-of the code and tests.
+I built this with Claude, Anthropic's AI assistant. It started as a quiz
+generator design for a college programming course, and I turned it into a
+compliance training tool because I work in HR systems. Claude wrote the code
+and automated tests. I made the decisions above, tested the tool by hand, and
+found the problems listed here.
